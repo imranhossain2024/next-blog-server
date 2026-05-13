@@ -14,8 +14,9 @@ const createPost = async (payload: Prisma.PostCreateInput): Promise<Post> => {
             }
         }
     })
-
+    console.log(result)
     return result;
+
 }
 
 const getAllPosts = async ({
